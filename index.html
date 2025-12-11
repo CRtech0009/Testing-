@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+   
+</head>
+<style>
+* body {
+    font-family: 'Roboto', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    
+     
+  /* ... other styles ... */
+  background-image: url(/st);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+     }
+
+}
+
+
+.container {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    max-width: 400px; /* Limit width for better responsivenes*/
+}
+
+
+.login-form h1 {
+    color: #333;
+    margin-bottom: 30px;
+    font-size: 2.5rem; /* Larger heading */
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+.login-form button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 14px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: background-color 0.3s ease;
+}
+
+.login-form button:hover {
+    background-color: #45a049;
+}
+
+.forgot-password, .signup-link {
+    margin-top: 15px;
+}
+
+.signup-link a {
+    color: #2980b9;
+    text-decoration: none;
+}
+
+.signup-link a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive Styling (Media Queries) */
+@media (max-width: 450px) {
+    .container {
+        padding: 20px;
+    }
+
+    .login-form h1 {
+        font-size: 2rem;
+    }
+
+    .form-group label {
+        font-size: 14px;
+    }
+    h2{
+
+        text-align: cent;
+        :center;
+    }
+}
+
+</style>
+    
+<body >
+    
+    
+    <div class="container">
+        <div class="login-form">
+            <h1>Login</h1>
+            
+            <form action="#">
+                <div class="form-group">
+                    <label for="username">Username:</label>
+                    <input type="text" id="username" name="username" placeholder="Enter your username" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password" placeholder="Enter your password" required>
+                </div>
+                <button type="submit">Login</button>
+            </form>
+            <p class="forgot-password">Forgot your password?</p>
+            <p class="signup-link">Don't have an account? <a href="#">Sign Up  
+                
+             </a>
+        </div>
+    </div>
+
+
+
+</body>
+</html>
+
+
+
+        
